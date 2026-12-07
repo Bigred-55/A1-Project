@@ -6,6 +6,8 @@
 [RequireComponent(typeof(Rigidbody))]
 public class RigidbodyCharacterController : MonoBehaviour
 {
+    // test comment
+
     /// <summary>
     /// Settings that control the character's movement.
     /// </summary>
